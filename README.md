@@ -10,3 +10,7 @@ Requires Java 11 or newer.
 javac Main.java
 java Main
 ```
+
+## Verify
+
+Run `./scripts/smoke-test.sh` with a Java 11+ JDK. This checks the program output without leaving compiled files in the project.
